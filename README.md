@@ -38,7 +38,7 @@ All tables and figures are produced by the notebooks and saved as CSV/PNG files.
 | Supplementary Table S8 (paired statistics) | each notebook, CELL 8 | `<dataset>/comparison/table_ablation_paired_image_level.csv`, `table_ablation_paired_seed_level.csv`, `table_baselines_paired_image_level.csv`, `table_baselines_paired_seed_level.csv` |
 | Supplementary Table S9 (per-class recall) | each notebook, CELL 8 | `<dataset>/comparison/table_ablation_per_class_recall.csv`, `table_baselines_per_class_recall.csv` |
 | Supplementary Fig. S1 (example images) | `scripts/figure_S1.py` | `paper_tables_figures/proposed_with_dermamnist_e/FigureS1.png` |
-| Supplementary Fig. S2 (decision curves) | each notebook, CELL 6 | `<dataset>/proposed/analysis/figures/decision_curve.png` |
+| Supplementary Fig. S2 (decision curves) | BreastMNIST and DermaMNIST-E, CELL 6 | `breastmnist/proposed/analysis/figures/decision_curve.png`, `dermamnist_e/proposed/analysis/figures/decision_curve.png` |
 | Supplementary Fig. S3 (BUS-BRA) | BreastMNIST, CELL 9 | `external_busbra/proposed/figure_external_busbra.png` |
 | Supplementary Fig. S4 (cross-attention weights) | each notebook, CELL 10 | `<dataset>/proposed/interpretability/figure_cross_attention_maps.png` |
 | Supplementary Fig. S5 (Grad-CAM, all classes) | each notebook, CELL 10 | `<dataset>/proposed/interpretability/figure3_gradcam_examples.png` |
