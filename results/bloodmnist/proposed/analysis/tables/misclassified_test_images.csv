@@ -1,0 +1,75 @@
+test_index,file,true_class,n_seeds_wrong,most_frequent_prediction
+999,test/erythroblast/test_2512.png,EBL,5,BAS
+1118,test/erythroblast/test_2908.png,EBL,5,MON
+1232,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_3341.png",IG,5,NEU
+1248,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_1130.png",IG,5,NEU
+1368,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_3373.png",IG,5,NEU
+1392,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_2434.png",IG,5,NEU
+1410,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_340.png",IG,5,NEU
+1770,test/lymphocyte/test_1213.png,LYM,5,MON
+2151,test/monocyte/test_1750.png,MON,5,LYM
+2418,test/neutrophil/test_1762.png,NEU,5,IG
+2481,test/neutrophil/test_1063.png,NEU,5,IG
+2483,test/neutrophil/test_35.png,NEU,5,IG
+2540,test/neutrophil/test_3126.png,NEU,5,EOS
+2545,test/neutrophil/test_2750.png,NEU,5,IG
+2678,test/neutrophil/test_3212.png,NEU,5,IG
+2704,test/neutrophil/test_2384.png,NEU,5,IG
+2840,test/neutrophil/test_476.png,NEU,5,IG
+2877,test/neutrophil/test_839.png,NEU,5,IG
+970,test/erythroblast/test_849.png,EBL,4,NEU
+992,test/erythroblast/test_379.png,EBL,4,IG
+1133,test/erythroblast/test_349.png,EBL,4,NEU
+1285,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_1629.png",IG,4,NEU
+1671,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_2960.png",IG,4,NEU
+2321,test/neutrophil/test_916.png,NEU,4,IG
+2359,test/neutrophil/test_2011.png,NEU,4,IG
+2491,test/neutrophil/test_809.png,NEU,4,IG
+2635,test/neutrophil/test_1067.png,NEU,4,IG
+1221,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_1902.png",IG,3,NEU
+1494,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_714.png",IG,3,NEU
+1516,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_1918.png",IG,3,NEU
+1648,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_963.png",IG,3,BAS
+1921,test/lymphocyte/test_1211.png,LYM,3,MON
+2143,test/monocyte/test_967.png,MON,3,IG
+2356,test/neutrophil/test_2982.png,NEU,3,IG
+2600,test/neutrophil/test_2753.png,NEU,3,IG
+2699,test/neutrophil/test_1833.png,NEU,3,IG
+193,test/basophil/test_1748.png,BAS,2,BAS
+884,test/erythroblast/test_1219.png,EBL,2,EBL
+1332,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_2041.png",IG,2,IG
+1351,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_3015.png",IG,2,IG
+1373,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_2506.png",IG,2,IG
+1428,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_209.png",IG,2,IG
+2344,test/neutrophil/test_2565.png,NEU,2,NEU
+2496,test/neutrophil/test_1658.png,NEU,2,NEU
+2653,test/neutrophil/test_8.png,NEU,2,NEU
+2760,test/neutrophil/test_1392.png,NEU,2,NEU
+57,test/basophil/test_240.png,BAS,1,BAS
+893,test/erythroblast/test_2941.png,EBL,1,EBL
+1071,test/erythroblast/test_69.png,EBL,1,EBL
+1264,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_1618.png",IG,1,IG
+1273,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_122.png",IG,1,IG
+1301,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_633.png",IG,1,IG
+1357,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_1575.png",IG,1,IG
+1388,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_225.png",IG,1,IG
+1456,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_2847.png",IG,1,IG
+1539,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_1943.png",IG,1,IG
+1585,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_724.png",IG,1,IG
+1619,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_148.png",IG,1,IG
+1626,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_869.png",IG,1,IG
+1652,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_2537.png",IG,1,IG
+1702,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_814.png",IG,1,IG
+1744,"test/immature granulocytes(myelocytes, metamyelocytes and promyelocytes)/test_3025.png",IG,1,IG
+1936,test/lymphocyte/test_2605.png,LYM,1,LYM
+2046,test/monocyte/test_1459.png,MON,1,MON
+2065,test/monocyte/test_616.png,MON,1,MON
+2091,test/monocyte/test_1462.png,MON,1,MON
+2114,test/monocyte/test_1377.png,MON,1,MON
+2125,test/monocyte/test_3410.png,MON,1,MON
+2197,test/monocyte/test_1640.png,MON,1,MON
+2472,test/neutrophil/test_403.png,NEU,1,NEU
+2756,test/neutrophil/test_2917.png,NEU,1,NEU
+2818,test/neutrophil/test_2835.png,NEU,1,NEU
+2819,test/neutrophil/test_2539.png,NEU,1,NEU
+2868,test/neutrophil/test_2086.png,NEU,1,NEU

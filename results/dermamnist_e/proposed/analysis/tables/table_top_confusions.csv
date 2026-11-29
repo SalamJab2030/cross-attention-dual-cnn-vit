@@ -1,0 +1,11 @@
+,True class,Predicted as,Mean count per seed,% of true class
+1,MEL,NV,37.8,22.11
+2,BKL,NV,30.2,13.92
+3,NV,MEL,22.4,2.47
+4,NV,BKL,19.0,2.09
+5,BKL,MEL,16.4,7.56
+6,MEL,BKL,13.4,7.84
+7,DF,NV,9.4,21.36
+8,BCC,BKL,8.0,8.6
+9,BKL,AK,7.8,3.59
+10,BKL,BCC,7.0,3.23

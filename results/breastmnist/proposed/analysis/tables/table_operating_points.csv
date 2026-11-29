@@ -1,0 +1,6 @@
+Target,Threshold chosen on,Test sensitivity of Malignant (%),Test specificity (%)
+default (arg-max),-,82.86 ± 9.13,95.61 ± 1.75
+specificity ≥ 90%,validation set,91.90 ± 2.71,87.54 ± 3.64
+specificity ≥ 95%,validation set,86.67 ± 7.06,93.86 ± 2.56
+sensitivity ≥ 90%,validation set,88.10 ± 4.12,92.46 ± 4.63
+sensitivity ≥ 95%,validation set,88.10 ± 4.12,92.46 ± 4.63

@@ -1,0 +1,17 @@
+Model,Params (M),Trainable (M),GMACs / image,Train s/epoch,Train min/seed,Infer. ms/image (b=1),Infer. ms/image (b=32),Peak train mem (GB),Peak infer. mem b=32 (GB),GPU
+Proposed model,35.32,16.90,5.307,32.5 ± 0.3,27.1 ± 0.2,27.86,0.93,1.71,0.87,NVIDIA A100-SXM4-40GB
+EfficientNet-B0 + Transformer,7.58,6.32,0.479,14.4 ± 0.1,12.0 ± 0.1,12.32,0.42,0.79,0.57,NVIDIA A100-SXM4-40GB
+Xception + Transformer,24.58,7.42,4.655,11.9 ± 0.0,9.9 ± 0.0,10.06,0.51,1.17,0.98,NVIDIA A100-SXM4-40GB
+Self-attention only (dual stream),32.15,13.74,5.135,23.7 ± 0.1,19.8 ± 0.1,22.71,0.76,1.63,1.01,NVIDIA A100-SXM4-40GB
+EfficientNet-B0 (linear head),4.02,2.75,0.385,8.9 ± 0.0,7.4 ± 0.0,9.08,0.29,0.60,0.55,NVIDIA A100-SXM4-40GB
+Xception (linear head),20.82,3.67,4.551,9.1 ± 0.0,7.6 ± 0.0,6.04,0.45,1.10,0.97,NVIDIA A100-SXM4-40GB
+Late logit ensemble (linear-head EffNet + Xception),24.84,6.42,4.936,-,-,15.12,0.74,-,-,-
+Fusion: concatenation,35.32,16.90,4.987,15.6 ± 0.0,13.0 ± 0.0,15.22,0.67,1.62,1.02,NVIDIA A100-SXM4-40GB
+Fusion: averaging,35.32,16.90,4.987,15.6 ± 0.0,13.0 ± 0.0,16.75,0.67,1.62,1.02,NVIDIA A100-SXM4-40GB
+Fusion: gated,35.32,16.90,4.987,15.6 ± 0.0,13.0 ± 0.0,15.45,0.67,1.62,1.02,NVIDIA A100-SXM4-40GB
+Fusion: late logit (parameter-matched),35.33,16.91,4.987,15.7 ± 0.0,13.1 ± 0.0,15.51,0.67,1.62,1.02,NVIDIA A100-SXM4-40GB
+Early fusion + Transformer,35.32,16.90,5.376,18.8 ± 0.0,15.6 ± 0.0,18.90,0.76,1.72,1.03,NVIDIA A100-SXM4-40GB
+Joint Transformer (98 tokens),35.32,16.90,5.765,21.1 ± 0.1,17.6 ± 0.1,18.15,0.83,2.10,0.86,NVIDIA A100-SXM4-40GB
+Homogeneous cross-attention (EffNet x2),18.32,15.79,1.131,33.0 ± 0.1,27.5 ± 0.1,29.84,0.98,1.45,0.45,NVIDIA A100-SXM4-40GB
+ConvNeXt-T,27.83,26.29,4.455,22.7 ± 0.0,18.9 ± 0.0,5.60,0.79,1.75,0.54,NVIDIA A100-SXM4-40GB
+Swin-T,27.52,26.03,4.490,23.3 ± 0.1,19.4 ± 0.1,14.50,0.95,1.73,0.61,NVIDIA A100-SXM4-40GB

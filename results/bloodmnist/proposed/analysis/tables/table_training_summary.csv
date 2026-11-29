@@ -1,0 +1,6 @@
+seed,best epoch,best val acc (%),mean epoch time (s),total training time (min)
+0,20,99.12,57.7,48.1
+1,19,99.18,58.7,48.9
+2,6,99.07,58.4,48.7
+3,25,99.18,58.4,48.7
+4,15,99.01,58.5,48.7

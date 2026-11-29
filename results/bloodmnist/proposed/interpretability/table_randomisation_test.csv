@@ -1,0 +1,12 @@
+"Randomised up to (cascading, top to bottom)","Spearman, EfficientNet map","Spearman, Xception map","SSIM, fused map"
+classifier,0.089 ± 0.391,0.106 ± 0.425,0.348 ± 0.169
+CLS heads,0.082 ± 0.369,-0.002 ± 0.499,0.324 ± 0.159
+transformer block 6,0.111 ± 0.384,-0.018 ± 0.496,0.345 ± 0.181
+transformer block 5,0.023 ± 0.383,-0.060 ± 0.531,0.328 ± 0.158
+transformer block 4,0.000 ± 0.321,-0.214 ± 0.483,0.284 ± 0.151
+transformer block 3,0.039 ± 0.314,-0.089 ± 0.469,0.321 ± 0.141
+transformer block 2,0.063 ± 0.304,-0.007 ± 0.514,0.344 ± 0.148
+transformer block 1,0.039 ± 0.297,-0.111 ± 0.449,0.318 ± 0.134
+"projections, CLS tokens, positional embeddings",0.004 ± 0.242,0.032 ± 0.395,0.317 ± 0.116
+EfficientNet features[7] + Xception block12,0.029 ± 0.231,-0.022 ± 0.127,0.318 ± 0.094
+EfficientNet features[6] + Xception block11,0.023 ± 0.162,0.005 ± 0.144,0.284 ± 0.099

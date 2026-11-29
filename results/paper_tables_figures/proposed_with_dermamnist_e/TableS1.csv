@@ -1,0 +1,33 @@
+Parameters,Values
+Implementation framework,PyTorch 2.14.1+cu130
+Libraries,"torchvision 0.29.1+cu130, timm 1.0.31, Python 3.13.16"
+Hardware (GPU),NVIDIA A100-SXM4-40GB (42.4 GB)
+Input image size (S × S × C),224 × 224 × 3
+Input normalisation,"x/255 -> [0,1]"
+Shared embedding dimension (D),256
+Number of transformer blocks (L),6
+Number of attention heads (H_a),4
+MLP hidden dimension (D_mlp),512
+Activation function,GELU
+Dropout rate,0.1
+Spatial feature-map size (h × w),7 × 7
+Number of spatial tokens (N = h · w),49
+Number of tokens after CLS addition (N + 1),50
+Number of output classes (C_out),Dataset-dependent
+EfficientNet-B0 fine-tuning,"last two MBConv stages trainable (features[6], features[7]); all other layers frozen - 2,743,580 / 4,007,548 parameters trainable"
+Xception fine-tuning,"trainable modules: body.block11, body.block12 - 3,653,560 / 20,806,952 parameters trainable"
+Batch normalisation,"training mode during training, evaluation mode during validation/testing (running statistics updated in all layers)"
+Loss function,cross-entropy (unweighted)
+Optimizer,Adam
+Learning rate (η),0.0001
+Weight decay,0
+Learning-rate schedule,none
+Data augmentation,none
+Batch size (B),32
+Number of training epochs (E),50
+Model selection,epoch with highest validation accuracy (strictly greater)
+Random seeds,"0, 1, 2, 3, 4"
+Total / trainable parameters,"35,318,699 / 16,901,339"
+GMACs per image,5.307
+"Inference time (ms/image, batch 1 / batch 32)",27.862 / 0.934
+Grad-CAM fusion weight (λ),Adaptive branch-wise weighting

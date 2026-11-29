@@ -1,0 +1,5 @@
+Quantity correlated with lambda (Spearman),rho
+spread(EffNet map) - spread(Xception map),0.834
+mean(EffNet map) - mean(Xception map) before normalisation (raw Grad-CAM strength),0.538
+deletion AUC(Xception) - deletion AUC(EffNet) (relative faithfulness of EffNet),0.151
+lambda: mean ± s.d. over test images,0.528 ± 0.190

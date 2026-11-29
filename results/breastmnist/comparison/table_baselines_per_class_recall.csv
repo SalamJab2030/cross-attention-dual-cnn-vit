@@ -1,0 +1,7 @@
+Model,malignant,"normal, benign"
+EfficientNet-B0 (linear head),74.29 ± 9.87,92.98 ± 1.64
+Xception (linear head),62.86 ± 7.26,96.67 ± 0.96
+Late logit ensemble (linear-head EffNet + Xception),69.05 ± 6.73,95.96 ± 1.00
+ConvNeXt-T,73.81 ± 2.92,95.96 ± 0.48
+Swin-T,75.71 ± 8.65,94.56 ± 2.27
+Proposed model,82.86 ± 9.13,95.61 ± 1.75

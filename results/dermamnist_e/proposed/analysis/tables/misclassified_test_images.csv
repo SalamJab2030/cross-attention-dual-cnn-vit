@@ -1,0 +1,508 @@
+test_index,file,true_class,n_seeds_wrong,most_frequent_prediction
+9,test/actinic keratoses and intraepithelial carcinoma/test_340.png,AK,5,BKL
+14,test/actinic keratoses and intraepithelial carcinoma/test_60.png,AK,5,DF
+40,test/actinic keratoses and intraepithelial carcinoma/test_221.png,AK,5,BCC
+76,test/basal cell carcinoma/test_1388.png,BCC,5,NV
+79,test/basal cell carcinoma/test_87.png,BCC,5,NV
+83,test/basal cell carcinoma/test_745.png,BCC,5,BKL
+149,test/benign keratosis-like lesions/test_219.png,BKL,5,BCC
+151,test/benign keratosis-like lesions/test_1196.png,BKL,5,NV
+181,test/benign keratosis-like lesions/test_1378.png,BKL,5,MEL
+275,test/benign keratosis-like lesions/test_1004.png,BKL,5,NV
+288,test/benign keratosis-like lesions/test_385.png,BKL,5,MEL
+338,test/benign keratosis-like lesions/test_1469.png,BKL,5,NV
+345,test/benign keratosis-like lesions/test_1080.png,BKL,5,NV
+361,test/dermatofibroma/test_1205.png,DF,5,NV
+368,test/dermatofibroma/test_610.png,DF,5,BCC
+1311,test/melanoma/test_1380.png,MEL,5,NV
+1335,test/melanoma/test_1126.png,MEL,5,NV
+1349,test/melanoma/test_1213.png,MEL,5,NV
+1362,test/melanoma/test_554.png,MEL,5,NV
+1371,test/melanoma/test_1193.png,MEL,5,NV
+1450,test/melanoma/test_553.png,MEL,5,NV
+1463,test/melanoma/test_1334.png,MEL,5,NV
+908,test/melanocytic nevi/test_659.png,NV,5,BKL
+915,test/melanocytic nevi/test_1278.png,NV,5,MEL
+972,test/melanocytic nevi/test_704.png,NV,5,BKL
+1068,test/melanocytic nevi/test_238.png,NV,5,MEL
+1230,test/melanocytic nevi/test_976.png,NV,5,AK
+1478,test/vascular lesions/test_1356.png,VASC,5,NV
+1486,test/vascular lesions/test_207.png,VASC,5,NV
+1494,test/vascular lesions/test_1392.png,VASC,5,NV
+1504,test/vascular lesions/test_654.png,VASC,5,MEL
+1510,test/vascular lesions/test_1446.png,VASC,5,BKL
+17,test/actinic keratoses and intraepithelial carcinoma/test_1288.png,AK,4,NV
+26,test/actinic keratoses and intraepithelial carcinoma/test_1137.png,AK,4,MEL
+31,test/actinic keratoses and intraepithelial carcinoma/test_802.png,AK,4,BKL
+52,test/basal cell carcinoma/test_662.png,BCC,4,AK
+73,test/basal cell carcinoma/test_827.png,BCC,4,BKL
+78,test/basal cell carcinoma/test_901.png,BCC,4,BKL
+113,test/basal cell carcinoma/test_1236.png,BCC,4,NV
+116,test/basal cell carcinoma/test_232.png,BCC,4,AK
+118,test/basal cell carcinoma/test_233.png,BCC,4,BKL
+127,test/basal cell carcinoma/test_576.png,BCC,4,AK
+138,test/benign keratosis-like lesions/test_399.png,BKL,4,AK
+142,test/benign keratosis-like lesions/test_732.png,BKL,4,AK
+153,test/benign keratosis-like lesions/test_1399.png,BKL,4,MEL
+173,test/benign keratosis-like lesions/test_702.png,BKL,4,AK
+186,test/benign keratosis-like lesions/test_1461.png,BKL,4,NV
+189,test/benign keratosis-like lesions/test_501.png,BKL,4,NV
+225,test/benign keratosis-like lesions/test_460.png,BKL,4,NV
+226,test/benign keratosis-like lesions/test_856.png,BKL,4,NV
+233,test/benign keratosis-like lesions/test_183.png,BKL,4,MEL
+236,test/benign keratosis-like lesions/test_625.png,BKL,4,MEL
+249,test/benign keratosis-like lesions/test_961.png,BKL,4,NV
+270,test/benign keratosis-like lesions/test_1187.png,BKL,4,NV
+279,test/benign keratosis-like lesions/test_1122.png,BKL,4,NV
+286,test/benign keratosis-like lesions/test_917.png,BKL,4,AK
+290,test/benign keratosis-like lesions/test_1467.png,BKL,4,NV
+294,test/benign keratosis-like lesions/test_1383.png,BKL,4,MEL
+315,test/benign keratosis-like lesions/test_1101.png,BKL,4,NV
+344,test/benign keratosis-like lesions/test_465.png,BKL,4,BCC
+346,test/benign keratosis-like lesions/test_938.png,BKL,4,AK
+347,test/benign keratosis-like lesions/test_775.png,BKL,4,AK
+362,test/dermatofibroma/test_1350.png,DF,4,AK
+363,test/dermatofibroma/test_478.png,DF,4,NV
+366,test/dermatofibroma/test_1169.png,DF,4,NV
+377,test/dermatofibroma/test_140.png,DF,4,BCC
+378,test/dermatofibroma/test_814.png,DF,4,NV
+379,test/dermatofibroma/test_1123.png,DF,4,BKL
+386,test/dermatofibroma/test_1068.png,DF,4,NV
+392,test/dermatofibroma/test_905.png,DF,4,NV
+396,test/dermatofibroma/test_192.png,DF,4,MEL
+1322,test/melanoma/test_850.png,MEL,4,AK
+1323,test/melanoma/test_487.png,MEL,4,NV
+1324,test/melanoma/test_329.png,MEL,4,BKL
+1329,test/melanoma/test_1160.png,MEL,4,NV
+1330,test/melanoma/test_108.png,MEL,4,BCC
+1336,test/melanoma/test_1006.png,MEL,4,NV
+1341,test/melanoma/test_24.png,MEL,4,AK
+1344,test/melanoma/test_1451.png,MEL,4,NV
+1361,test/melanoma/test_1082.png,MEL,4,NV
+1376,test/melanoma/test_1497.png,MEL,4,BKL
+1383,test/melanoma/test_1154.png,MEL,4,NV
+1392,test/melanoma/test_1299.png,MEL,4,NV
+1404,test/melanoma/test_910.png,MEL,4,BKL
+1406,test/melanoma/test_105.png,MEL,4,NV
+1415,test/melanoma/test_1052.png,MEL,4,NV
+1418,test/melanoma/test_1503.png,MEL,4,NV
+1420,test/melanoma/test_343.png,MEL,4,DF
+1425,test/melanoma/test_859.png,MEL,4,NV
+1427,test/melanoma/test_998.png,MEL,4,AK
+1437,test/melanoma/test_1146.png,MEL,4,NV
+1442,test/melanoma/test_1292.png,MEL,4,BKL
+1444,test/melanoma/test_119.png,MEL,4,NV
+1446,test/melanoma/test_454.png,MEL,4,NV
+1453,test/melanoma/test_675.png,MEL,4,AK
+1471,test/melanoma/test_287.png,MEL,4,NV
+455,test/melanocytic nevi/test_908.png,NV,4,BKL
+475,test/melanocytic nevi/test_44.png,NV,4,BKL
+658,test/melanocytic nevi/test_354.png,NV,4,BKL
+761,test/melanocytic nevi/test_110.png,NV,4,BKL
+868,test/melanocytic nevi/test_646.png,NV,4,AK
+895,test/melanocytic nevi/test_744.png,NV,4,BKL
+966,test/melanocytic nevi/test_916.png,NV,4,MEL
+1273,test/melanocytic nevi/test_723.png,NV,4,MEL
+1275,test/melanocytic nevi/test_112.png,NV,4,DF
+1476,test/vascular lesions/test_420.png,VASC,4,DF
+1479,test/vascular lesions/test_1298.png,VASC,4,NV
+1490,test/vascular lesions/test_1183.png,VASC,4,NV
+1507,test/vascular lesions/test_328.png,VASC,4,BCC
+7,test/actinic keratoses and intraepithelial carcinoma/test_583.png,AK,3,AK
+11,test/actinic keratoses and intraepithelial carcinoma/test_1001.png,AK,3,NV
+32,test/actinic keratoses and intraepithelial carcinoma/test_474.png,AK,3,AK
+33,test/actinic keratoses and intraepithelial carcinoma/test_592.png,AK,3,AK
+46,test/basal cell carcinoma/test_1198.png,BCC,3,NV
+49,test/basal cell carcinoma/test_584.png,BCC,3,BKL
+50,test/basal cell carcinoma/test_1455.png,BCC,3,BCC
+57,test/basal cell carcinoma/test_1317.png,BCC,3,BCC
+58,test/basal cell carcinoma/test_358.png,BCC,3,AK
+70,test/basal cell carcinoma/test_172.png,BCC,3,BCC
+84,test/basal cell carcinoma/test_1033.png,BCC,3,AK
+92,test/basal cell carcinoma/test_1452.png,BCC,3,BCC
+109,test/basal cell carcinoma/test_1481.png,BCC,3,BCC
+114,test/basal cell carcinoma/test_1270.png,BCC,3,BCC
+117,test/basal cell carcinoma/test_633.png,BCC,3,AK
+148,test/benign keratosis-like lesions/test_1275.png,BKL,3,MEL
+158,test/benign keratosis-like lesions/test_1478.png,BKL,3,NV
+164,test/benign keratosis-like lesions/test_503.png,BKL,3,NV
+172,test/benign keratosis-like lesions/test_600.png,BKL,3,MEL
+175,test/benign keratosis-like lesions/test_1256.png,BKL,3,MEL
+188,test/benign keratosis-like lesions/test_130.png,BKL,3,NV
+192,test/benign keratosis-like lesions/test_89.png,BKL,3,AK
+193,test/benign keratosis-like lesions/test_573.png,BKL,3,BKL
+200,test/benign keratosis-like lesions/test_148.png,BKL,3,MEL
+206,test/benign keratosis-like lesions/test_1364.png,BKL,3,BKL
+216,test/benign keratosis-like lesions/test_282.png,BKL,3,NV
+217,test/benign keratosis-like lesions/test_463.png,BKL,3,BKL
+234,test/benign keratosis-like lesions/test_50.png,BKL,3,NV
+238,test/benign keratosis-like lesions/test_1201.png,BKL,3,NV
+255,test/benign keratosis-like lesions/test_231.png,BKL,3,NV
+257,test/benign keratosis-like lesions/test_1125.png,BKL,3,MEL
+262,test/benign keratosis-like lesions/test_1081.png,BKL,3,NV
+264,test/benign keratosis-like lesions/test_1214.png,BKL,3,BKL
+267,test/benign keratosis-like lesions/test_408.png,BKL,3,BCC
+268,test/benign keratosis-like lesions/test_1012.png,BKL,3,NV
+274,test/benign keratosis-like lesions/test_422.png,BKL,3,BKL
+276,test/benign keratosis-like lesions/test_770.png,BKL,3,MEL
+285,test/benign keratosis-like lesions/test_1222.png,BKL,3,NV
+293,test/benign keratosis-like lesions/test_1091.png,BKL,3,BCC
+296,test/benign keratosis-like lesions/test_987.png,BKL,3,BKL
+305,test/benign keratosis-like lesions/test_384.png,BKL,3,NV
+308,test/benign keratosis-like lesions/test_954.png,BKL,3,NV
+309,test/benign keratosis-like lesions/test_1251.png,BKL,3,NV
+312,test/benign keratosis-like lesions/test_296.png,BKL,3,NV
+326,test/benign keratosis-like lesions/test_1311.png,BKL,3,MEL
+328,test/benign keratosis-like lesions/test_97.png,BKL,3,NV
+334,test/benign keratosis-like lesions/test_677.png,BKL,3,NV
+342,test/benign keratosis-like lesions/test_794.png,BKL,3,MEL
+354,test/dermatofibroma/test_1141.png,DF,3,DF
+365,test/dermatofibroma/test_1309.png,DF,3,DF
+372,test/dermatofibroma/test_1390.png,DF,3,DF
+375,test/dermatofibroma/test_891.png,DF,3,NV
+382,test/dermatofibroma/test_117.png,DF,3,DF
+385,test/dermatofibroma/test_1175.png,DF,3,AK
+389,test/dermatofibroma/test_715.png,DF,3,DF
+395,test/dermatofibroma/test_731.png,DF,3,BCC
+1307,test/melanoma/test_816.png,MEL,3,BKL
+1308,test/melanoma/test_428.png,MEL,3,AK
+1309,test/melanoma/test_767.png,MEL,3,BKL
+1315,test/melanoma/test_333.png,MEL,3,MEL
+1316,test/melanoma/test_1414.png,MEL,3,BKL
+1319,test/melanoma/test_131.png,MEL,3,NV
+1327,test/melanoma/test_1340.png,MEL,3,AK
+1339,test/melanoma/test_1410.png,MEL,3,NV
+1342,test/melanoma/test_799.png,MEL,3,BKL
+1351,test/melanoma/test_374.png,MEL,3,NV
+1360,test/melanoma/test_1109.png,MEL,3,NV
+1370,test/melanoma/test_707.png,MEL,3,AK
+1377,test/melanoma/test_1165.png,MEL,3,NV
+1381,test/melanoma/test_187.png,MEL,3,NV
+1384,test/melanoma/test_974.png,MEL,3,AK
+1390,test/melanoma/test_1323.png,MEL,3,NV
+1399,test/melanoma/test_1151.png,MEL,3,NV
+1403,test/melanoma/test_352.png,MEL,3,NV
+1405,test/melanoma/test_1116.png,MEL,3,NV
+1407,test/melanoma/test_396.png,MEL,3,MEL
+1411,test/melanoma/test_1167.png,MEL,3,VASC
+1414,test/melanoma/test_514.png,MEL,3,BKL
+1430,test/melanoma/test_1384.png,MEL,3,NV
+1434,test/melanoma/test_780.png,MEL,3,BKL
+1438,test/melanoma/test_1480.png,MEL,3,NV
+1443,test/melanoma/test_1053.png,MEL,3,BKL
+1457,test/melanoma/test_1262.png,MEL,3,BKL
+1460,test/melanoma/test_588.png,MEL,3,NV
+408,test/melanocytic nevi/test_1085.png,NV,3,NV
+415,test/melanocytic nevi/test_1433.png,NV,3,BCC
+468,test/melanocytic nevi/test_306.png,NV,3,NV
+507,test/melanocytic nevi/test_1249.png,NV,3,BKL
+541,test/melanocytic nevi/test_255.png,NV,3,BKL
+554,test/melanocytic nevi/test_512.png,NV,3,BCC
+566,test/melanocytic nevi/test_705.png,NV,3,BKL
+585,test/melanocytic nevi/test_1114.png,NV,3,BKL
+588,test/melanocytic nevi/test_935.png,NV,3,BKL
+613,test/melanocytic nevi/test_1255.png,NV,3,BKL
+633,test/melanocytic nevi/test_909.png,NV,3,BKL
+634,test/melanocytic nevi/test_1325.png,NV,3,BKL
+745,test/melanocytic nevi/test_250.png,NV,3,MEL
+791,test/melanocytic nevi/test_1404.png,NV,3,MEL
+843,test/melanocytic nevi/test_1463.png,NV,3,MEL
+889,test/melanocytic nevi/test_413.png,NV,3,BCC
+930,test/melanocytic nevi/test_1252.png,NV,3,BCC
+1002,test/melanocytic nevi/test_1326.png,NV,3,BKL
+1020,test/melanocytic nevi/test_1329.png,NV,3,MEL
+1037,test/melanocytic nevi/test_1479.png,NV,3,MEL
+1115,test/melanocytic nevi/test_778.png,NV,3,MEL
+1155,test/melanocytic nevi/test_543.png,NV,3,BKL
+1179,test/melanocytic nevi/test_424.png,NV,3,BKL
+1208,test/melanocytic nevi/test_268.png,NV,3,AK
+1482,test/vascular lesions/test_375.png,VASC,3,BCC
+1498,test/vascular lesions/test_366.png,VASC,3,NV
+1499,test/vascular lesions/test_83.png,VASC,3,VASC
+10,test/actinic keratoses and intraepithelial carcinoma/test_612.png,AK,2,AK
+29,test/actinic keratoses and intraepithelial carcinoma/test_1076.png,AK,2,AK
+34,test/actinic keratoses and intraepithelial carcinoma/test_467.png,AK,2,AK
+37,test/actinic keratoses and intraepithelial carcinoma/test_495.png,AK,2,AK
+38,test/actinic keratoses and intraepithelial carcinoma/test_829.png,AK,2,AK
+41,test/actinic keratoses and intraepithelial carcinoma/test_822.png,AK,2,AK
+44,test/basal cell carcinoma/test_421.png,BCC,2,BCC
+45,test/basal cell carcinoma/test_764.png,BCC,2,BCC
+53,test/basal cell carcinoma/test_1207.png,BCC,2,BCC
+56,test/basal cell carcinoma/test_155.png,BCC,2,BCC
+60,test/basal cell carcinoma/test_1423.png,BCC,2,BCC
+64,test/basal cell carcinoma/test_1450.png,BCC,2,BCC
+65,test/basal cell carcinoma/test_461.png,BCC,2,BCC
+67,test/basal cell carcinoma/test_63.png,BCC,2,BCC
+80,test/basal cell carcinoma/test_1129.png,BCC,2,BCC
+81,test/basal cell carcinoma/test_40.png,BCC,2,BCC
+86,test/basal cell carcinoma/test_759.png,BCC,2,BCC
+91,test/basal cell carcinoma/test_1422.png,BCC,2,BCC
+94,test/basal cell carcinoma/test_842.png,BCC,2,BCC
+105,test/basal cell carcinoma/test_1477.png,BCC,2,BCC
+111,test/basal cell carcinoma/test_919.png,BCC,2,BCC
+123,test/basal cell carcinoma/test_1468.png,BCC,2,BCC
+124,test/basal cell carcinoma/test_380.png,BCC,2,BCC
+125,test/basal cell carcinoma/test_941.png,BCC,2,BCC
+134,test/basal cell carcinoma/test_897.png,BCC,2,BCC
+135,test/basal cell carcinoma/test_1510.png,BCC,2,BCC
+139,test/benign keratosis-like lesions/test_125.png,BKL,2,BKL
+156,test/benign keratosis-like lesions/test_193.png,BKL,2,BKL
+161,test/benign keratosis-like lesions/test_1032.png,BKL,2,BKL
+162,test/benign keratosis-like lesions/test_228.png,BKL,2,BKL
+163,test/benign keratosis-like lesions/test_725.png,BKL,2,BKL
+194,test/benign keratosis-like lesions/test_1147.png,BKL,2,BKL
+195,test/benign keratosis-like lesions/test_1293.png,BKL,2,BKL
+197,test/benign keratosis-like lesions/test_591.png,BKL,2,BKL
+201,test/benign keratosis-like lesions/test_922.png,BKL,2,BKL
+203,test/benign keratosis-like lesions/test_841.png,BKL,2,BKL
+210,test/benign keratosis-like lesions/test_1363.png,BKL,2,BKL
+211,test/benign keratosis-like lesions/test_1054.png,BKL,2,BKL
+214,test/benign keratosis-like lesions/test_1115.png,BKL,2,BKL
+224,test/benign keratosis-like lesions/test_93.png,BKL,2,BKL
+231,test/benign keratosis-like lesions/test_1449.png,BKL,2,BKL
+237,test/benign keratosis-like lesions/test_1405.png,BKL,2,BKL
+243,test/benign keratosis-like lesions/test_1248.png,BKL,2,BKL
+244,test/benign keratosis-like lesions/test_1396.png,BKL,2,BKL
+251,test/benign keratosis-like lesions/test_645.png,BKL,2,BKL
+265,test/benign keratosis-like lesions/test_15.png,BKL,2,BKL
+266,test/benign keratosis-like lesions/test_1181.png,BKL,2,BKL
+282,test/benign keratosis-like lesions/test_1264.png,BKL,2,BKL
+299,test/benign keratosis-like lesions/test_295.png,BKL,2,BKL
+310,test/benign keratosis-like lesions/test_126.png,BKL,2,BKL
+318,test/benign keratosis-like lesions/test_1199.png,BKL,2,BKL
+321,test/benign keratosis-like lesions/test_818.png,BKL,2,BKL
+323,test/benign keratosis-like lesions/test_1176.png,BKL,2,BKL
+324,test/benign keratosis-like lesions/test_439.png,BKL,2,BKL
+325,test/benign keratosis-like lesions/test_539.png,BKL,2,BKL
+333,test/benign keratosis-like lesions/test_23.png,BKL,2,BKL
+339,test/benign keratosis-like lesions/test_158.png,BKL,2,BKL
+349,test/benign keratosis-like lesions/test_1200.png,BKL,2,BKL
+357,test/dermatofibroma/test_72.png,DF,2,DF
+374,test/dermatofibroma/test_698.png,DF,2,DF
+383,test/dermatofibroma/test_346.png,DF,2,DF
+388,test/dermatofibroma/test_1464.png,DF,2,DF
+390,test/dermatofibroma/test_1131.png,DF,2,DF
+391,test/dermatofibroma/test_1036.png,DF,2,DF
+1305,test/melanoma/test_1359.png,MEL,2,MEL
+1313,test/melanoma/test_1212.png,MEL,2,MEL
+1317,test/melanoma/test_244.png,MEL,2,MEL
+1318,test/melanoma/test_1075.png,MEL,2,MEL
+1328,test/melanoma/test_1300.png,MEL,2,MEL
+1333,test/melanoma/test_513.png,MEL,2,MEL
+1340,test/melanoma/test_873.png,MEL,2,MEL
+1343,test/melanoma/test_1010.png,MEL,2,MEL
+1347,test/melanoma/test_960.png,MEL,2,MEL
+1350,test/melanoma/test_1144.png,MEL,2,MEL
+1357,test/melanoma/test_913.png,MEL,2,MEL
+1358,test/melanoma/test_256.png,MEL,2,MEL
+1363,test/melanoma/test_1009.png,MEL,2,MEL
+1386,test/melanoma/test_881.png,MEL,2,MEL
+1388,test/melanoma/test_683.png,MEL,2,MEL
+1389,test/melanoma/test_274.png,MEL,2,MEL
+1396,test/melanoma/test_666.png,MEL,2,MEL
+1397,test/melanoma/test_1369.png,MEL,2,MEL
+1401,test/melanoma/test_1086.png,MEL,2,MEL
+1416,test/melanoma/test_388.png,MEL,2,MEL
+1419,test/melanoma/test_1375.png,MEL,2,MEL
+1421,test/melanoma/test_1128.png,MEL,2,MEL
+1422,test/melanoma/test_160.png,MEL,2,MEL
+1433,test/melanoma/test_594.png,MEL,2,MEL
+1445,test/melanoma/test_427.png,MEL,2,MEL
+1447,test/melanoma/test_955.png,MEL,2,MEL
+1458,test/melanoma/test_59.png,MEL,2,MEL
+1467,test/melanoma/test_1136.png,MEL,2,MEL
+1472,test/melanoma/test_1366.png,MEL,2,MEL
+1474,test/melanoma/test_719.png,MEL,2,MEL
+432,test/melanocytic nevi/test_264.png,NV,2,NV
+440,test/melanocytic nevi/test_462.png,NV,2,NV
+452,test/melanocytic nevi/test_632.png,NV,2,NV
+478,test/melanocytic nevi/test_1268.png,NV,2,NV
+603,test/melanocytic nevi/test_288.png,NV,2,NV
+677,test/melanocytic nevi/test_1381.png,NV,2,NV
+714,test/melanocytic nevi/test_1242.png,NV,2,NV
+722,test/melanocytic nevi/test_876.png,NV,2,NV
+771,test/melanocytic nevi/test_1180.png,NV,2,NV
+794,test/melanocytic nevi/test_1444.png,NV,2,NV
+805,test/melanocytic nevi/test_451.png,NV,2,NV
+831,test/melanocytic nevi/test_851.png,NV,2,NV
+836,test/melanocytic nevi/test_1132.png,NV,2,NV
+850,test/melanocytic nevi/test_565.png,NV,2,NV
+851,test/melanocytic nevi/test_377.png,NV,2,NV
+858,test/melanocytic nevi/test_397.png,NV,2,NV
+879,test/melanocytic nevi/test_1476.png,NV,2,NV
+884,test/melanocytic nevi/test_510.png,NV,2,NV
+898,test/melanocytic nevi/test_1374.png,NV,2,NV
+940,test/melanocytic nevi/test_1078.png,NV,2,NV
+981,test/melanocytic nevi/test_1353.png,NV,2,NV
+991,test/melanocytic nevi/test_27.png,NV,2,NV
+1005,test/melanocytic nevi/test_102.png,NV,2,NV
+1051,test/melanocytic nevi/test_660.png,NV,2,NV
+1098,test/melanocytic nevi/test_263.png,NV,2,NV
+1160,test/melanocytic nevi/test_1486.png,NV,2,NV
+1181,test/melanocytic nevi/test_1420.png,NV,2,NV
+1218,test/melanocytic nevi/test_475.png,NV,2,NV
+1294,test/melanocytic nevi/test_847.png,NV,2,NV
+1485,test/vascular lesions/test_665.png,VASC,2,VASC
+1491,test/vascular lesions/test_25.png,VASC,2,VASC
+1492,test/vascular lesions/test_1046.png,VASC,2,VASC
+1493,test/vascular lesions/test_1260.png,VASC,2,VASC
+1500,test/vascular lesions/test_275.png,VASC,2,VASC
+1505,test/vascular lesions/test_284.png,VASC,2,VASC
+1506,test/vascular lesions/test_1377.png,VASC,2,VASC
+20,test/actinic keratoses and intraepithelial carcinoma/test_894.png,AK,1,AK
+30,test/actinic keratoses and intraepithelial carcinoma/test_1361.png,AK,1,AK
+48,test/basal cell carcinoma/test_361.png,BCC,1,BCC
+51,test/basal cell carcinoma/test_883.png,BCC,1,BCC
+55,test/basal cell carcinoma/test_762.png,BCC,1,BCC
+61,test/basal cell carcinoma/test_1071.png,BCC,1,BCC
+69,test/basal cell carcinoma/test_29.png,BCC,1,BCC
+88,test/basal cell carcinoma/test_1406.png,BCC,1,BCC
+89,test/basal cell carcinoma/test_21.png,BCC,1,BCC
+97,test/basal cell carcinoma/test_1104.png,BCC,1,BCC
+98,test/basal cell carcinoma/test_434.png,BCC,1,BCC
+101,test/basal cell carcinoma/test_1218.png,BCC,1,BCC
+106,test/basal cell carcinoma/test_405.png,BCC,1,BCC
+108,test/basal cell carcinoma/test_1379.png,BCC,1,BCC
+120,test/basal cell carcinoma/test_536.png,BCC,1,BCC
+121,test/basal cell carcinoma/test_429.png,BCC,1,BCC
+122,test/basal cell carcinoma/test_1322.png,BCC,1,BCC
+132,test/basal cell carcinoma/test_168.png,BCC,1,BCC
+145,test/benign keratosis-like lesions/test_417.png,BKL,1,BKL
+160,test/benign keratosis-like lesions/test_887.png,BKL,1,BKL
+165,test/benign keratosis-like lesions/test_902.png,BKL,1,BKL
+167,test/benign keratosis-like lesions/test_1197.png,BKL,1,BKL
+169,test/benign keratosis-like lesions/test_1211.png,BKL,1,BKL
+174,test/benign keratosis-like lesions/test_166.png,BKL,1,BKL
+179,test/benign keratosis-like lesions/test_1070.png,BKL,1,BKL
+185,test/benign keratosis-like lesions/test_574.png,BKL,1,BKL
+198,test/benign keratosis-like lesions/test_1439.png,BKL,1,BKL
+207,test/benign keratosis-like lesions/test_1345.png,BKL,1,BKL
+208,test/benign keratosis-like lesions/test_53.png,BKL,1,BKL
+212,test/benign keratosis-like lesions/test_1059.png,BKL,1,BKL
+213,test/benign keratosis-like lesions/test_1140.png,BKL,1,BKL
+215,test/benign keratosis-like lesions/test_617.png,BKL,1,BKL
+219,test/benign keratosis-like lesions/test_224.png,BKL,1,BKL
+235,test/benign keratosis-like lesions/test_844.png,BKL,1,BKL
+254,test/benign keratosis-like lesions/test_650.png,BKL,1,BKL
+260,test/benign keratosis-like lesions/test_605.png,BKL,1,BKL
+269,test/benign keratosis-like lesions/test_1077.png,BKL,1,BKL
+280,test/benign keratosis-like lesions/test_509.png,BKL,1,BKL
+281,test/benign keratosis-like lesions/test_1509.png,BKL,1,BKL
+284,test/benign keratosis-like lesions/test_1327.png,BKL,1,BKL
+287,test/benign keratosis-like lesions/test_738.png,BKL,1,BKL
+292,test/benign keratosis-like lesions/test_1489.png,BKL,1,BKL
+298,test/benign keratosis-like lesions/test_1496.png,BKL,1,BKL
+313,test/benign keratosis-like lesions/test_1107.png,BKL,1,BKL
+327,test/benign keratosis-like lesions/test_310.png,BKL,1,BKL
+330,test/benign keratosis-like lesions/test_589.png,BKL,1,BKL
+331,test/benign keratosis-like lesions/test_1465.png,BKL,1,BKL
+340,test/benign keratosis-like lesions/test_559.png,BKL,1,BKL
+341,test/benign keratosis-like lesions/test_400.png,BKL,1,BKL
+343,test/benign keratosis-like lesions/test_568.png,BKL,1,BKL
+348,test/benign keratosis-like lesions/test_2.png,BKL,1,BKL
+358,test/dermatofibroma/test_890.png,DF,1,DF
+360,test/dermatofibroma/test_530.png,DF,1,DF
+367,test/dermatofibroma/test_1121.png,DF,1,DF
+369,test/dermatofibroma/test_1096.png,DF,1,DF
+370,test/dermatofibroma/test_520.png,DF,1,DF
+380,test/dermatofibroma/test_508.png,DF,1,DF
+1310,test/melanoma/test_129.png,MEL,1,MEL
+1325,test/melanoma/test_688.png,MEL,1,MEL
+1326,test/melanoma/test_345.png,MEL,1,MEL
+1337,test/melanoma/test_1475.png,MEL,1,MEL
+1346,test/melanoma/test_691.png,MEL,1,MEL
+1353,test/melanoma/test_5.png,MEL,1,MEL
+1359,test/melanoma/test_534.png,MEL,1,MEL
+1365,test/melanoma/test_1178.png,MEL,1,MEL
+1368,test/melanoma/test_805.png,MEL,1,MEL
+1369,test/melanoma/test_1265.png,MEL,1,MEL
+1372,test/melanoma/test_699.png,MEL,1,MEL
+1374,test/melanoma/test_1057.png,MEL,1,MEL
+1385,test/melanoma/test_237.png,MEL,1,MEL
+1391,test/melanoma/test_80.png,MEL,1,MEL
+1394,test/melanoma/test_846.png,MEL,1,MEL
+1400,test/melanoma/test_1357.png,MEL,1,MEL
+1410,test/melanoma/test_1142.png,MEL,1,MEL
+1417,test/melanoma/test_438.png,MEL,1,MEL
+1423,test/melanoma/test_1438.png,MEL,1,MEL
+1432,test/melanoma/test_1049.png,MEL,1,MEL
+1436,test/melanoma/test_344.png,MEL,1,MEL
+1440,test/melanoma/test_603.png,MEL,1,MEL
+1454,test/melanoma/test_1240.png,MEL,1,MEL
+1465,test/melanoma/test_1432.png,MEL,1,MEL
+1466,test/melanoma/test_971.png,MEL,1,MEL
+1473,test/melanoma/test_341.png,MEL,1,MEL
+1475,test/melanoma/test_1314.png,MEL,1,MEL
+459,test/melanocytic nevi/test_1370.png,NV,1,NV
+492,test/melanocytic nevi/test_1320.png,NV,1,NV
+493,test/melanocytic nevi/test_872.png,NV,1,NV
+500,test/melanocytic nevi/test_525.png,NV,1,NV
+520,test/melanocytic nevi/test_1217.png,NV,1,NV
+523,test/melanocytic nevi/test_593.png,NV,1,NV
+528,test/melanocytic nevi/test_781.png,NV,1,NV
+549,test/melanocytic nevi/test_516.png,NV,1,NV
+550,test/melanocytic nevi/test_1337.png,NV,1,NV
+552,test/melanocytic nevi/test_1421.png,NV,1,NV
+562,test/melanocytic nevi/test_204.png,NV,1,NV
+564,test/melanocytic nevi/test_1435.png,NV,1,NV
+646,test/melanocytic nevi/test_322.png,NV,1,NV
+652,test/melanocytic nevi/test_1172.png,NV,1,NV
+664,test/melanocytic nevi/test_127.png,NV,1,NV
+698,test/melanocytic nevi/test_1019.png,NV,1,NV
+725,test/melanocytic nevi/test_1430.png,NV,1,NV
+736,test/melanocytic nevi/test_624.png,NV,1,NV
+743,test/melanocytic nevi/test_906.png,NV,1,NV
+768,test/melanocytic nevi/test_672.png,NV,1,NV
+780,test/melanocytic nevi/test_1069.png,NV,1,NV
+781,test/melanocytic nevi/test_1385.png,NV,1,NV
+789,test/melanocytic nevi/test_55.png,NV,1,NV
+790,test/melanocytic nevi/test_721.png,NV,1,NV
+792,test/melanocytic nevi/test_884.png,NV,1,NV
+796,test/melanocytic nevi/test_657.png,NV,1,NV
+810,test/melanocytic nevi/test_965.png,NV,1,NV
+816,test/melanocytic nevi/test_1409.png,NV,1,NV
+835,test/melanocytic nevi/test_826.png,NV,1,NV
+844,test/melanocytic nevi/test_1030.png,NV,1,NV
+852,test/melanocytic nevi/test_840.png,NV,1,NV
+865,test/melanocytic nevi/test_107.png,NV,1,NV
+896,test/melanocytic nevi/test_1139.png,NV,1,NV
+938,test/melanocytic nevi/test_882.png,NV,1,NV
+944,test/melanocytic nevi/test_800.png,NV,1,NV
+945,test/melanocytic nevi/test_1349.png,NV,1,NV
+963,test/melanocytic nevi/test_1418.png,NV,1,NV
+978,test/melanocytic nevi/test_863.png,NV,1,NV
+984,test/melanocytic nevi/test_877.png,NV,1,NV
+988,test/melanocytic nevi/test_371.png,NV,1,NV
+1004,test/melanocytic nevi/test_1047.png,NV,1,NV
+1025,test/melanocytic nevi/test_1397.png,NV,1,NV
+1036,test/melanocytic nevi/test_1434.png,NV,1,NV
+1054,test/melanocytic nevi/test_679.png,NV,1,NV
+1075,test/melanocytic nevi/test_435.png,NV,1,NV
+1087,test/melanocytic nevi/test_1203.png,NV,1,NV
+1103,test/melanocytic nevi/test_1307.png,NV,1,NV
+1109,test/melanocytic nevi/test_1135.png,NV,1,NV
+1111,test/melanocytic nevi/test_1331.png,NV,1,NV
+1120,test/melanocytic nevi/test_178.png,NV,1,NV
+1122,test/melanocytic nevi/test_613.png,NV,1,NV
+1126,test/melanocytic nevi/test_1219.png,NV,1,NV
+1133,test/melanocytic nevi/test_190.png,NV,1,NV
+1169,test/melanocytic nevi/test_104.png,NV,1,NV
+1170,test/melanocytic nevi/test_900.png,NV,1,NV
+1180,test/melanocytic nevi/test_364.png,NV,1,NV
+1196,test/melanocytic nevi/test_1259.png,NV,1,NV
+1212,test/melanocytic nevi/test_1145.png,NV,1,NV
+1225,test/melanocytic nevi/test_1297.png,NV,1,NV
+1236,test/melanocytic nevi/test_569.png,NV,1,NV
+1238,test/melanocytic nevi/test_1485.png,NV,1,NV
+1240,test/melanocytic nevi/test_227.png,NV,1,NV
+1259,test/melanocytic nevi/test_450.png,NV,1,NV
+1260,test/melanocytic nevi/test_1025.png,NV,1,NV
+1264,test/melanocytic nevi/test_276.png,NV,1,NV
+1286,test/melanocytic nevi/test_790.png,NV,1,NV
+1295,test/melanocytic nevi/test_1417.png,NV,1,NV
+1296,test/melanocytic nevi/test_1285.png,NV,1,NV
+1297,test/melanocytic nevi/test_283.png,NV,1,NV
+1495,test/vascular lesions/test_1398.png,VASC,1,VASC
+1497,test/vascular lesions/test_1351.png,VASC,1,VASC
+1502,test/vascular lesions/test_685.png,VASC,1,VASC
+1509,test/vascular lesions/test_357.png,VASC,1,VASC

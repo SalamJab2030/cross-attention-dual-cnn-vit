@@ -1,0 +1,3 @@
+,True class,Predicted as,Mean count per seed,% of true class
+1,Malignant,Normal/benign,7.2,17.14
+2,Normal/benign,Malignant,5.0,4.39

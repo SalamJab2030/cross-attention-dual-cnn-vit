@@ -1,0 +1,10 @@
+Comparison,n maps,SSIM,Dice,IoU
+"EfficientNet vs Xception branch, proposed (seed 3, full test set)",156,0.344 ± 0.120,0.357 ± 0.185,0.233 ± 0.144
+   class Malignant,42,0.305 ± 0.125,0.349 ± 0.147,0.221 ± 0.107
+   class Normal/benign,114,0.359 ± 0.115,0.359 ± 0.198,0.237 ± 0.155
+"EfficientNet vs Xception branch, proposed (mean over 5 seeds)",156,0.336 ± 0.020,0.352 ± 0.008,0.231 ± 0.007
+"Reference: same EfficientNet map, two seeds of the proposed model (mean over 10 seed pairs)",156,0.441 ± 0.041,0.454 ± 0.049,0.327 ± 0.043
+"Reference: same Xception map, two seeds of the proposed model (mean over 10 seed pairs)",156,0.450 ± 0.087,0.530 ± 0.087,0.399 ± 0.085
+"Reference: same fused map, two seeds of the proposed model (mean over 10 seed pairs)",156,0.451 ± 0.062,0.484 ± 0.071,0.353 ± 0.065
+"Reference: EfficientNet vs Xception branch, self-attention-only variant (mean over 5 seeds)",156,0.329 ± 0.054,0.349 ± 0.046,0.232 ± 0.039
+Reference: EfficientNet map vs random 7x7 map (chance level),156,0.164 ± 0.095,0.251 ± 0.107,0.148 ± 0.073

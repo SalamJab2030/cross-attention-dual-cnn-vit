@@ -1,0 +1,30 @@
+test_index,file,true_class,n_seeds_wrong,most_frequent_prediction
+0,test/malignant/test_24.png,Malignant,5,Normal/benign
+85,"test/normal, benign/test_76.png",Normal/benign,5,Malignant
+116,"test/normal, benign/test_149.png",Normal/benign,5,Malignant
+2,test/malignant/test_68.png,Malignant,4,Normal/benign
+8,test/malignant/test_141.png,Malignant,4,Normal/benign
+19,test/malignant/test_132.png,Malignant,4,Normal/benign
+21,test/malignant/test_15.png,Malignant,3,Normal/benign
+64,"test/normal, benign/test_91.png",Normal/benign,3,Malignant
+16,test/malignant/test_44.png,Malignant,2,Malignant
+24,test/malignant/test_119.png,Malignant,2,Malignant
+37,test/malignant/test_40.png,Malignant,2,Malignant
+38,test/malignant/test_0.png,Malignant,2,Malignant
+92,"test/normal, benign/test_84.png",Normal/benign,2,Normal/benign
+137,"test/normal, benign/test_143.png",Normal/benign,2,Normal/benign
+154,"test/normal, benign/test_3.png",Normal/benign,2,Normal/benign
+4,test/malignant/test_138.png,Malignant,1,Malignant
+13,test/malignant/test_85.png,Malignant,1,Malignant
+14,test/malignant/test_128.png,Malignant,1,Malignant
+23,test/malignant/test_120.png,Malignant,1,Malignant
+26,test/malignant/test_123.png,Malignant,1,Malignant
+32,test/malignant/test_150.png,Malignant,1,Malignant
+33,test/malignant/test_135.png,Malignant,1,Malignant
+41,test/malignant/test_126.png,Malignant,1,Malignant
+80,"test/normal, benign/test_100.png",Normal/benign,1,Normal/benign
+98,"test/normal, benign/test_103.png",Normal/benign,1,Normal/benign
+109,"test/normal, benign/test_63.png",Normal/benign,1,Normal/benign
+115,"test/normal, benign/test_108.png",Normal/benign,1,Normal/benign
+131,"test/normal, benign/test_116.png",Normal/benign,1,Normal/benign
+150,"test/normal, benign/test_57.png",Normal/benign,1,Normal/benign

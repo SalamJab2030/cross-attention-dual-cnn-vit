@@ -1,0 +1,6 @@
+Threshold (chosen on BreastMNIST validation),BUS-BRA sensitivity (%),BUS-BRA specificity (%)
+default (arg-max),22.21 ± 10.20,96.07 ± 2.09
+specificity ≥ 90%,63.16 ± 21.80,65.46 ± 20.62
+specificity ≥ 95%,33.25 ± 8.73,91.61 ± 3.78
+sensitivity ≥ 90%,39.51 ± 23.84,85.30 ± 17.85
+sensitivity ≥ 95%,39.51 ± 23.84,85.30 ± 17.85

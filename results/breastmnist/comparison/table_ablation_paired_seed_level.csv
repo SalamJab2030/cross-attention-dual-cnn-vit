@@ -1,0 +1,41 @@
+Metric,Comparison,Seeds,Mean diff (pp),95% CI (pp),Effect size d_z,Proposed better in,Permutation p,Holm-adjusted p
+Accuracy,Proposed − EfficientNet-B0 + Transformer,5,6.54,3.87 to 9.20,3.05,5/5 seeds,0.0625,0.625
+Accuracy,Proposed − Xception + Transformer,5,4.49,-0.85 to 9.83,1.04,4/5 seeds,0.125,0.625
+Accuracy,Proposed − Self-attention only (dual stream),5,5.38,1.93 to 8.84,1.94,5/5 seeds,0.0625,0.625
+Accuracy,Proposed − Fusion: concatenation,5,5.26,3.20 to 7.32,3.17,5/5 seeds,0.0625,0.625
+Accuracy,Proposed − Fusion: averaging,5,6.28,4.97 to 7.59,5.96,5/5 seeds,0.0625,0.625
+Accuracy,Proposed − Fusion: gated,5,6.41,2.94 to 9.88,2.29,5/5 seeds,0.0625,0.625
+Accuracy,Proposed − Fusion: late logit (parameter-matched),5,4.36,1.21 to 7.51,1.72,5/5 seeds,0.0625,0.625
+Accuracy,Proposed − Early fusion + Transformer,5,5.77,0.70 to 10.83,1.41,5/5 seeds,0.0625,0.625
+Accuracy,Proposed − Joint Transformer (98 tokens),5,5.77,3.45 to 8.09,3.09,5/5 seeds,0.0625,0.625
+Accuracy,Proposed − Homogeneous cross-attention (EffNet x2),5,6.15,1.49 to 10.82,1.64,5/5 seeds,0.0625,0.625
+Balanced accuracy,Proposed − EfficientNet-B0 + Transformer,5,6.88,0.88 to 12.88,1.42,5/5 seeds,0.0625,0.625
+Balanced accuracy,Proposed − Xception + Transformer,5,8.33,-0.69 to 17.36,1.15,4/5 seeds,0.125,0.625
+Balanced accuracy,Proposed − Self-attention only (dual stream),5,9.25,2.25 to 16.25,1.64,5/5 seeds,0.0625,0.625
+Balanced accuracy,Proposed − Fusion: concatenation,5,6.75,2.01 to 11.50,1.77,5/5 seeds,0.0625,0.625
+Balanced accuracy,Proposed − Fusion: averaging,5,9.26,5.33 to 13.20,2.92,5/5 seeds,0.0625,0.625
+Balanced accuracy,Proposed − Fusion: gated,5,9.05,3.31 to 14.78,1.96,5/5 seeds,0.0625,0.625
+Balanced accuracy,Proposed − Fusion: late logit (parameter-matched),5,6.89,0.26 to 13.53,1.29,4/5 seeds,0.125,0.625
+Balanced accuracy,Proposed − Early fusion + Transformer,5,8.91,-0.55 to 18.37,1.17,4/5 seeds,0.125,0.625
+Balanced accuracy,Proposed − Joint Transformer (98 tokens),5,7.86,2.96 to 12.75,1.99,5/5 seeds,0.0625,0.625
+Balanced accuracy,Proposed − Homogeneous cross-attention (EffNet x2),5,8.27,-1.03 to 17.57,1.1,5/5 seeds,0.0625,0.625
+AUC,Proposed − EfficientNet-B0 + Transformer,5,5.92,3.85 to 7.99,3.55,5/5 seeds,0.0625,0.625
+AUC,Proposed − Xception + Transformer,5,6.28,4.31 to 8.25,3.96,5/5 seeds,0.0625,0.625
+AUC,Proposed − Self-attention only (dual stream),5,4.22,2.32 to 6.12,2.76,5/5 seeds,0.0625,0.625
+AUC,Proposed − Fusion: concatenation,5,5.17,3.36 to 6.98,3.55,5/5 seeds,0.0625,0.625
+AUC,Proposed − Fusion: averaging,5,6.58,4.53 to 8.64,3.98,5/5 seeds,0.0625,0.625
+AUC,Proposed − Fusion: gated,5,5.57,4.47 to 6.67,6.29,5/5 seeds,0.0625,0.625
+AUC,Proposed − Fusion: late logit (parameter-matched),5,4.96,3.52 to 6.39,4.28,5/5 seeds,0.0625,0.625
+AUC,Proposed − Early fusion + Transformer,5,6.06,2.02 to 10.10,1.86,5/5 seeds,0.0625,0.625
+AUC,Proposed − Joint Transformer (98 tokens),5,6.46,0.94 to 11.97,1.45,5/5 seeds,0.0625,0.625
+AUC,Proposed − Homogeneous cross-attention (EffNet x2),5,7.39,5.40 to 9.38,4.6,5/5 seeds,0.0625,0.625
+Recall malignant,Proposed − EfficientNet-B0 + Transformer,5,7.62,-8.63 to 23.87,0.58,4/5 seeds,0.3125,0.9375
+Recall malignant,Proposed − Xception + Transformer,5,16.67,-1.32 to 34.65,1.15,4/5 seeds,0.125,0.75
+Recall malignant,Proposed − Self-attention only (dual stream),5,17.62,2.75 to 32.49,1.47,5/5 seeds,0.0625,0.625
+Recall malignant,Proposed − Fusion: concatenation,5,10.0,-1.71 to 21.71,1.06,4/5 seeds,0.1875,0.9375
+Recall malignant,Proposed − Fusion: averaging,5,15.71,3.96 to 27.47,1.66,5/5 seeds,0.0625,0.625
+Recall malignant,Proposed − Fusion: gated,5,14.76,1.98 to 27.55,1.43,5/5 seeds,0.0625,0.625
+Recall malignant,Proposed − Fusion: late logit (parameter-matched),5,12.38,-2.31 to 27.07,1.05,4/5 seeds,0.1875,0.9375
+Recall malignant,Proposed − Early fusion + Transformer,5,15.71,-3.96 to 35.39,0.99,4/5 seeds,0.1875,0.9375
+Recall malignant,Proposed − Joint Transformer (98 tokens),5,12.38,1.64 to 23.12,1.43,5/5 seeds,0.0625,0.625
+Recall malignant,Proposed − Homogeneous cross-attention (EffNet x2),5,12.86,-7.48 to 33.19,0.79,4/5 seeds,0.1875,0.9375

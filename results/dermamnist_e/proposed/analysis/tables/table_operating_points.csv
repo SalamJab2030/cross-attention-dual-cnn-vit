@@ -1,0 +1,6 @@
+Target,Threshold chosen on,Test sensitivity of MEL (%),Test specificity (%)
+default (arg-max),-,64.21 ± 8.78,96.39 ± 1.28
+specificity ≥ 90%,validation set,84.56 ± 5.01,83.16 ± 3.63
+specificity ≥ 95%,validation set,75.79 ± 7.04,91.58 ± 1.05
+sensitivity ≥ 90%,validation set,88.77 ± 6.57,76.01 ± 10.00
+sensitivity ≥ 95%,validation set,88.77 ± 6.57,76.01 ± 10.00

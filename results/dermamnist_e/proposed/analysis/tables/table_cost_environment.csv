@@ -1,0 +1,17 @@
+,Value
+Total parameters,"35,318,699"
+Trainable parameters,"16,901,339"
+  EfficientNet-B0 backbone (trainable / total),"2,743,580 / 4,007,548"
+  Xception backbone (trainable / total),"3,653,560 / 20,806,952"
+  1x1 projections (trainable / total),"852,480 / 852,480"
+  Cross-attention transformer (6 blocks) (trainable / total),"9,489,408 / 9,489,408"
+  CLS heads + classifier (trainable / total),"136,199 / 136,199"
+  CLS tokens + positional embeddings (trainable / total),"26,112 / 26,112"
+GMACs per image (224 × 224),5.307
+"Inference time, batch 1 (ms/image)",27.862
+"Inference time, batch 32 (ms/image)",0.934
+Mean training time per epoch (s),32.5
+"Peak GPU memory, training (GB)",1.71
+"Peak GPU memory, inference batch 1 / 32 (GB)",0.19 / 0.87
+GPU,NVIDIA A100-SXM4-40GB
+Software,"PyTorch 2.14.1+cu130, torchvision 0.29.1+cu130, timm 1.0.31"

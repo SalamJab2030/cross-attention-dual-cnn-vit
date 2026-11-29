@@ -1,0 +1,21 @@
+Metric,Comparison,Seeds,Mean diff (pp),95% CI (pp),Effect size d_z,Proposed better in,Permutation p,Holm-adjusted p
+Accuracy,Proposed − EfficientNet-B0 (linear head),5,4.23,0.07 to 8.39,1.26,4/5 seeds,0.125,0.5
+Accuracy,Proposed − Xception (linear head),5,4.62,1.36 to 7.87,1.76,5/5 seeds,0.0625,0.3125
+Accuracy,Proposed − Late logit ensemble (linear-head EffNet + Xception),5,3.46,-0.62 to 7.54,1.05,4/5 seeds,0.125,0.5
+Accuracy,Proposed − ConvNeXt-T,5,2.18,-0.18 to 4.54,1.15,4/5 seeds,0.125,0.5
+Accuracy,Proposed − Swin-T,5,2.69,-0.84 to 6.23,0.95,4/5 seeds,0.1875,0.5
+Balanced accuracy,Proposed − EfficientNet-B0 (linear head),5,5.6,-3.09 to 14.30,0.8,4/5 seeds,0.25,0.5
+Balanced accuracy,Proposed − Xception (linear head),5,9.47,2.93 to 16.01,1.8,5/5 seeds,0.0625,0.3125
+Balanced accuracy,Proposed − Late logit ensemble (linear-head EffNet + Xception),5,6.73,-0.85 to 14.31,1.1,4/5 seeds,0.125,0.5
+Balanced accuracy,Proposed − ConvNeXt-T,5,4.35,-0.47 to 9.16,1.12,4/5 seeds,0.125,0.5
+Balanced accuracy,Proposed − Swin-T,5,4.1,-2.17 to 10.36,0.81,4/5 seeds,0.1875,0.5
+AUC,Proposed − EfficientNet-B0 (linear head),5,6.41,3.55 to 9.28,2.78,5/5 seeds,0.0625,0.3125
+AUC,Proposed − Xception (linear head),5,4.06,1.72 to 6.40,2.15,5/5 seeds,0.0625,0.3125
+AUC,Proposed − Late logit ensemble (linear-head EffNet + Xception),5,3.53,0.97 to 6.08,1.71,5/5 seeds,0.0625,0.3125
+AUC,Proposed − ConvNeXt-T,5,6.02,4.69 to 7.34,5.65,5/5 seeds,0.0625,0.3125
+AUC,Proposed − Swin-T,5,5.11,3.03 to 7.18,3.06,5/5 seeds,0.0625,0.3125
+Recall malignant,Proposed − EfficientNet-B0 (linear head),5,8.57,-10.08 to 27.22,0.57,4/5 seeds,0.3125,0.5
+Recall malignant,Proposed − Xception (linear head),5,20.0,5.88 to 34.12,1.76,5/5 seeds,0.0625,0.3125
+Recall malignant,Proposed − Late logit ensemble (linear-head EffNet + Xception),5,13.81,-1.89 to 29.51,1.09,4/5 seeds,0.125,0.5
+Recall malignant,Proposed − ConvNeXt-T,5,9.05,-1.49 to 19.58,1.07,4/5 seeds,0.125,0.5
+Recall malignant,Proposed − Swin-T,5,7.14,-5.57 to 19.86,0.7,4/5 seeds,0.1875,0.5

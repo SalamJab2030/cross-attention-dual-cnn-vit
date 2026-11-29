@@ -1,0 +1,11 @@
+Comparison,Seeds,Accuracy diff (pp),Paired bootstrap 95% CI (pp),Paired bootstrap p,"McNemar per seed (b = only proposed correct, c = only other correct, p)",Seeds with McNemar p < 0.05,Holm-adjusted p
+Proposed − EfficientNet-B0 + Transformer,5,6.54,2.44 to 10.90,0.001,"s0: b=11, c=6, p=0.332; s1: b=15, c=6, p=0.078; s2: b=16, c=3, p=0.004; s3: b=17, c=4, p=0.007; s4: b=19, c=8, p=0.052",2/5,0.004
+Proposed − Xception + Transformer,5,4.49,1.79 to 7.69,0.0,"s0: b=8, c=10, p=0.815; s1: b=9, c=5, p=0.424; s2: b=12, c=0, p=0.000; s3: b=18, c=3, p=0.001; s4: b=12, c=6, p=0.238",2/5,0.0
+Proposed − Self-attention only (dual stream),5,5.38,2.18 to 8.85,0.0,"s0: b=15, c=7, p=0.134; s1: b=13, c=6, p=0.167; s2: b=12, c=3, p=0.035; s3: b=18, c=3, p=0.001; s4: b=8, c=5, p=0.581",2/5,0.0
+Proposed − Fusion: concatenation,5,5.26,1.79 to 8.97,0.001,"s0: b=14, c=8, p=0.286; s1: b=12, c=5, p=0.143; s2: b=15, c=4, p=0.019; s3: b=15, c=4, p=0.019; s4: b=14, c=8, p=0.286",2/5,0.004
+Proposed − Fusion: averaging,5,6.28,2.95 to 10.13,0.0,"s0: b=15, c=6, p=0.078; s1: b=14, c=6, p=0.115; s2: b=14, c=5, p=0.064; s3: b=16, c=4, p=0.012; s4: b=17, c=6, p=0.035",2/5,0.0
+Proposed − Fusion: gated,5,6.41,2.82 to 10.38,0.0,"s0: b=10, c=7, p=0.629; s1: b=18, c=7, p=0.043; s2: b=14, c=1, p=0.001; s3: b=17, c=3, p=0.003; s4: b=18, c=9, p=0.122",3/5,0.0
+Proposed − Fusion: late logit (parameter-matched),5,4.36,1.28 to 7.69,0.003,"s0: b=11, c=9, p=0.824; s1: b=12, c=5, p=0.143; s2: b=12, c=3, p=0.035; s3: b=15, c=3, p=0.008; s4: b=9, c=5, p=0.424",2/5,0.004
+Proposed − Early fusion + Transformer,5,5.77,2.69 to 9.36,0.0,"s0: b=12, c=8, p=0.503; s1: b=15, c=6, p=0.078; s2: b=12, c=2, p=0.013; s3: b=22, c=3, p=0.000; s4: b=10, c=7, p=0.629",2/5,0.0
+Proposed − Joint Transformer (98 tokens),5,5.77,2.31 to 9.62,0.0,"s0: b=14, c=7, p=0.189; s1: b=17, c=6, p=0.035; s2: b=9, c=1, p=0.021; s3: b=16, c=3, p=0.004; s4: b=13, c=7, p=0.263",3/5,0.0
+Proposed − Homogeneous cross-attention (EffNet x2),5,6.15,2.44 to 10.13,0.002,"s0: b=11, c=9, p=0.824; s1: b=21, c=4, p=0.001; s2: b=17, c=4, p=0.007; s3: b=14, c=4, p=0.031; s4: b=14, c=8, p=0.286",3/5,0.004

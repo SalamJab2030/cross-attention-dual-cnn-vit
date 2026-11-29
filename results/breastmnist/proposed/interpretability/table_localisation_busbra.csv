@@ -1,0 +1,6 @@
+Map,Pointing game hit rate (%),Energy inside lesion (%),IoU (top 25% of map vs mask)
+fused (adaptive lambda),15.5,10.6 ± 12.6,0.100 ± 0.133
+EfficientNet branch,13.8,9.8 ± 11.7,0.086 ± 0.113
+Xception branch,18.7,12.4 ± 20.0,0.105 ± 0.154
+random map,7.9,8.9 ± 7.9,0.060 ± 0.062
+lesion area (fraction of image) = chance level for energy,,8.9 ± 7.7,

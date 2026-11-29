@@ -1,0 +1,16 @@
+Metric,Comparison,Seeds,Mean diff (pp),95% CI (pp),Effect size d_z,Proposed better in,Permutation p,Holm-adjusted p
+Accuracy,Proposed − EfficientNet-B0 (linear head),5,1.12,0.89 to 1.35,6.06,5/5 seeds,0.0625,0.3125
+Accuracy,Proposed − Xception (linear head),5,1.43,1.17 to 1.70,6.73,5/5 seeds,0.0625,0.3125
+Accuracy,Proposed − Late logit ensemble (linear-head EffNet + Xception),5,0.88,0.79 to 0.98,11.67,5/5 seeds,0.0625,0.3125
+Accuracy,Proposed − ConvNeXt-T,5,1.44,0.81 to 2.07,2.83,5/5 seeds,0.0625,0.3125
+Accuracy,Proposed − Swin-T,5,1.09,0.91 to 1.28,7.29,5/5 seeds,0.0625,0.3125
+Balanced accuracy,Proposed − EfficientNet-B0 (linear head),5,1.04,0.88 to 1.21,7.7,5/5 seeds,0.0625,0.3125
+Balanced accuracy,Proposed − Xception (linear head),5,1.53,1.29 to 1.76,8.02,5/5 seeds,0.0625,0.3125
+Balanced accuracy,Proposed − Late logit ensemble (linear-head EffNet + Xception),5,0.89,0.82 to 0.96,16.03,5/5 seeds,0.0625,0.3125
+Balanced accuracy,Proposed − ConvNeXt-T,5,1.43,0.84 to 2.02,3.02,5/5 seeds,0.0625,0.3125
+Balanced accuracy,Proposed − Swin-T,5,1.11,0.86 to 1.35,5.64,5/5 seeds,0.0625,0.3125
+AUC,Proposed − EfficientNet-B0 (linear head),5,0.02,-0.01 to 0.05,0.66,4/5 seeds,0.1875,0.625
+AUC,Proposed − Xception (linear head),5,-0.0,-0.02 to 0.02,-0.04,3/5 seeds,1.0,1.0
+AUC,Proposed − Late logit ensemble (linear-head EffNet + Xception),5,-0.01,-0.04 to 0.02,-0.55,2/5 seeds,0.375,0.75
+AUC,Proposed − ConvNeXt-T,5,-0.02,-0.05 to 0.01,-0.98,1/5 seeds,0.125,0.625
+AUC,Proposed − Swin-T,5,-0.04,-0.07 to -0.00,-1.32,1/5 seeds,0.125,0.625

@@ -1,0 +1,4 @@
+Dataset,Data Modality,No. of Classes,No. of Samples,Training / Validation / Test
+BreastMNIST,Breast Ultrasound,2,780,546 / 78 / 156
+BloodMNIST,Blood Cell Microscope,8,"17,092","11,959 / 1,712 / 3,421"
+DermaMNIST-E,Dermatoscope,7,"11,719","10,015 / 193 / 1,511"

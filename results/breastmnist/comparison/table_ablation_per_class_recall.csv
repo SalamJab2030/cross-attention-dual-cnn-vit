@@ -1,0 +1,12 @@
+Model,malignant,"normal, benign"
+EfficientNet-B0 + Transformer,75.24 ± 6.21,89.47 ± 3.92
+Xception + Transformer,66.19 ± 9.87,95.61 ± 1.75
+Self-attention only (dual stream),65.24 ± 6.43,94.74 ± 1.39
+Fusion: concatenation,72.86 ± 3.19,92.11 ± 1.39
+Fusion: averaging,67.14 ± 4.26,92.81 ± 2.87
+Fusion: gated,68.10 ± 4.33,92.28 ± 2.73
+Fusion: late logit (parameter-matched),70.48 ± 7.45,94.21 ± 1.82
+Early fusion + Transformer,67.14 ± 7.60,93.51 ± 1.82
+Joint Transformer (98 tokens),70.48 ± 5.98,92.28 ± 2.00
+Homogeneous cross-attention (EffNet x2),70.00 ± 8.84,91.93 ± 2.27
+Proposed model,82.86 ± 9.13,95.61 ± 1.75

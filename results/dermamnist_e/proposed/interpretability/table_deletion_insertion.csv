@@ -1,0 +1,6 @@
+Saliency map,Deletion AUC (lower is better),Insertion AUC (higher is better)
+"fused (adaptive lambda, Eq. 26)",0.603 ± 0.382,0.341 ± 0.163
+fused (fixed lambda = 0.5),0.603 ± 0.381,0.341 ± 0.164
+EfficientNet branch,0.593 ± 0.376,0.347 ± 0.172
+Xception branch,0.631 ± 0.360,0.335 ± 0.160
+random map,0.620 ± 0.355,0.388 ± 0.192

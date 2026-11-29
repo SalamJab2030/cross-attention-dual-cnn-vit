@@ -1,0 +1,6 @@
+Comparison,Seeds,Accuracy diff (pp),Paired bootstrap 95% CI (pp),Paired bootstrap p,"McNemar per seed (b = only proposed correct, c = only other correct, p)",Seeds with McNemar p < 0.05,Holm-adjusted p
+Proposed − EfficientNet-B0 (linear head),5,4.23,1.03 to 7.82,0.007,"s0: b=14, c=8, p=0.286; s1: b=11, c=6, p=0.332; s2: b=14, c=2, p=0.004; s3: b=14, c=3, p=0.013; s4: b=8, c=9, p=1.000",2/5,0.035
+Proposed − Xception (linear head),5,4.62,1.03 to 8.46,0.009,"s0: b=13, c=7, p=0.263; s1: b=10, c=6, p=0.454; s2: b=14, c=3, p=0.013; s3: b=15, c=3, p=0.008; s4: b=9, c=6, p=0.607",2/5,0.036
+Proposed − Late logit ensemble (linear-head EffNet + Xception),5,3.46,0.51 to 6.92,0.021,"s0: b=10, c=6, p=0.454; s1: b=9, c=6, p=0.607; s2: b=11, c=2, p=0.022; s3: b=14, c=2, p=0.004; s4: b=7, c=8, p=1.000",2/5,0.063
+Proposed − ConvNeXt-T,5,2.18,-1.03 to 5.64,0.173,"s0: b=11, c=9, p=0.824; s1: b=9, c=5, p=0.424; s2: b=8, c=2, p=0.109; s3: b=9, c=3, p=0.146; s4: b=6, c=7, p=1.000",0/5,0.208
+Proposed − Swin-T,5,2.69,-0.64 to 6.03,0.104,"s0: b=10, c=11, p=1.000; s1: b=9, c=5, p=0.424; s2: b=11, c=4, p=0.118; s3: b=13, c=3, p=0.021; s4: b=9, c=8, p=1.000",1/5,0.208

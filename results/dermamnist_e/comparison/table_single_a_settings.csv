@@ -1,0 +1,13 @@
+Item,Value
+Input,"224 x 224 x 3 RGB; x/255 -> [0,1]; augmentation: none"
+Backbones and trainable layers (proposed model),"EfficientNet-B0 (torchvision, IMAGENET1K_V1): last two MBConv stages (features[6], features[7]) trainable; Xception (timm 'xception' = legacy_xception, ImageNet weights): last two feature blocks (block11, block12) trainable; all other backbone layers frozen; BatchNorm layers follow model.train()/model.eval()"
+Projection,1 x 1 convolution: 1280 -> 256 (EfficientNet-B0) and 2048 -> 256 (Xception)
+Tokens,"7 x 7 feature map -> 49 patch tokens + 1 CLS token per stream (98 patch tokens in total), learned positional embeddings"
+Cross-attention transformer,"D = 256, 6 blocks, 4 heads, MLP dimension 512, dropout 0.1"
+Optimisation,"Adam, learning rate 0.0001, weight decay 0, scheduler: none, loss: cross-entropy (unweighted)"
+Batch size / epochs,32 / 50
+Checkpoint selection,epoch with highest validation accuracy (strictly greater); no early stopping
+Seeds,"0, 1, 2, 3, 4"
+Hardware,NVIDIA A100-SXM4-40GB (42.4 GB)
+Software,"Python 3.13.16, PyTorch 2.14.1+cu130, torchvision 0.29.1+cu130, timm 1.0.31, CUDA 13.0"
+Same training settings for all models,yes
