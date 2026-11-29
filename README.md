@@ -32,8 +32,7 @@ All tables and figures are produced by the notebooks and saved as CSV/PNG files.
 | Fig. 3 (Grad-CAM examples) | each notebook, CELL 10 | `<dataset>/proposed/interpretability/figure3_gradcam_examples.png` (selected rows) |
 | Fig. 4 (t-SNE) | each notebook, CELL 10 | `<dataset>/proposed/interpretability/figure4_tsne.png` |
 | Supplementary Tables S1–S3 (per-class performance) | each notebook, CELL 6 | `<dataset>/proposed/analysis/tables/table_per_class.csv` |
-| Supplementary Table S4 (operating points, calibration) | each notebook, CELL 6 | `<dataset>/proposed/analysis/tables/table_operating_points.csv`, `table_calibration.csv` |
-| Supplementary Table S5 (BUS-BRA) | BreastMNIST, CELL 9 | `external_busbra/proposed/table_external_overall.csv`, `table_external_operating_points.csv` |
+| Supplementary Table S4 (operating points, calibration) | each notebook, CELL 6 | `<dataset>/proposed/analysis/tables/table_calibration.csv`; operating points (BreastMNIST and DermaMNIST-E): `table_operating_points.csv` |
 | Supplementary Table S6 (attribution) | each notebook, CELL 10 | `<dataset>/proposed/interpretability/table_randomisation_test.csv`, `table_deletion_insertion.csv`, `table_gradcam_agreement.csv`, `table_lambda_analysis.csv`; `breastmnist/proposed/interpretability/table_localisation_busbra.csv` |
 | Supplementary Table S7 (separability) | each notebook, CELL 10 | `<dataset>/proposed/interpretability/table_embedding_separability.csv` |
 | Supplementary Table S8 (paired statistics) | each notebook, CELL 8 | `<dataset>/comparison/table_ablation_paired_image_level.csv`, `table_ablation_paired_seed_level.csv`, `table_baselines_paired_image_level.csv`, `table_baselines_paired_seed_level.csv` |
