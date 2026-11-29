@@ -1,0 +1,37 @@
+{
+  "title": "Code for \"Cross-Attention Transformers with Heterogeneous Dual Feature Extraction Networks for Biomedical Image Classification\"",
+  "upload_type": "software",
+  "description": "Executed Google Colab notebooks (with all outputs) for training and evaluating the dual-backbone (EfficientNet-B0 + Xception) cross-attention transformer, its ablation variants and re-trained baselines on BreastMNIST, BloodMNIST and DermaMNIST-E, and for the external test on BUS-BRA, together with the result tables and figures of the article. Per-seed predictions and trained weights: https://doi.org/10.5281/zenodo.24663469.",
+  "creators": [
+    {
+      "name": "Edan, Salam Jabbar",
+      "affiliation": "Computerized Intelligence Systems Laboratory, Department of Computer Engineering, University of Tabriz, Iran"
+    },
+    {
+      "name": "Feizi-Derakhshi, Mohammad-Reza",
+      "affiliation": "Computerized Intelligence Systems Laboratory, Department of Computer Engineering, University of Tabriz, Iran"
+    },
+    {
+      "name": "Asadpour, Mohammad",
+      "affiliation": "Department of Computer Engineering, University of Tabriz, Iran"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "medical image classification",
+    "cross-attention",
+    "transformer",
+    "EfficientNet",
+    "Xception",
+    "MedMNIST"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24663469",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    }
+  ]
+}

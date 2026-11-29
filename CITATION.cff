@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Code for 'Cross-Attention Transformers with Heterogeneous Dual Feature Extraction Networks for Biomedical Image Classification'"
+type: software
+license: MIT
+version: "1.0.0"
+authors:
+  - family-names: Edan
+    given-names: Salam Jabbar
+    affiliation: "University of Tabriz, Iran"
+  - family-names: Feizi-Derakhshi
+    given-names: Mohammad-Reza
+    affiliation: "University of Tabriz, Iran"
+  - family-names: Asadpour
+    given-names: Mohammad
+    affiliation: "University of Tabriz, Iran"
+preferred-citation:
+  type: article
+  title: "Cross-Attention Transformers with Heterogeneous Dual Feature Extraction Networks for Biomedical Image Classification"
+  journal: "Scientific Reports"
+  authors:
+    - family-names: Edan
+      given-names: Salam Jabbar
+    - family-names: Feizi-Derakhshi
+      given-names: Mohammad-Reza
+    - family-names: Asadpour
+      given-names: Mohammad
